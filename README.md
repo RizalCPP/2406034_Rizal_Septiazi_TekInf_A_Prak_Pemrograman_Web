@@ -15,7 +15,7 @@
 
 ---
 
-## 📖 Tentang Proyek
+##  Tentang Proyek
 
 **Garut.Atlas** adalah aplikasi web modern berbasis **Next.js** dan **TypeScript** yang dirancang sebagai panduan eksplorasi digital untuk wisata alam, cagar budaya, hingga kuliner legendaris di Kabupaten Garut, Jawa Barat. 
 
@@ -23,18 +23,18 @@ Aplikasi ini menggabungkan antarmuka visual bergaya editorial (*3D Perspective C
 
 ---
 
-## ✨ Fitur Utama
+##  Fitur Utama
 
 | Fitur | Deskripsi |
 | :--- | :--- |
-| 🎠 **3D Perspective Carousel** | Eksplorasi destinasi unggulan (Talaga Bodas, Gunung Papandayan, Pantai Santolo, Situ Bagendit, Candi Cangkuang) dengan transisi animasi halus dan latar belakang dinamis. |
-| 🧭 **Filter Skenario Perjalanan** | Penyaringan destinasi berdasarkan gaya perjalanan: **One-Day Trip**, **Camping & Pendakian**, dan **Lintas Selatan**. |
-| 📸 **Galeri Multi-Foto Interaktif** | Tampilan pratinjau berbagai sudut lokasi lengkap dengan *thumbnail strip*, keterangan foto, dan navigasi *keyboard* (`←` / `→`). |
-| 🎒 **Cuaca Mikro & Travel Checklist** | Informasi suhu rata-rata tiap medan beserta daftar perlengkapan bawaan interaktif yang tersimpan otomatis di peramban. |
-| 💰 **Itinerary Builder & Kalkulator Biaya** | Perhitungan otomatis estimasi tiket masuk, estimasi BBM & parkir berdasarkan titik keberangkatan (Garut Kota / Bandung), alokasi oleh-oleh, hingga pembagian patungan per orang. |
-| 📲 **Salin & Bagikan ke WhatsApp** | Ekspor ringkasan jadwal perjalanan, tautan Google Maps, dan rincian anggaran dalam format pesan siap kirim ke grup WhatsApp. |
-| 🔍 **Pencarian Cepat (`Ctrl + K`)** | Pencarian instan untuk menemukan nama destinasi, kecamatan, hingga rekomendasi kuliner dan oleh-oleh khas Garut. |
-| 🗺️ **Panduan Rute & Kondisi Medan** | Informasi rute lengkap dari Alun-Alun Garut Kota maupun Tol Cileunyi (Bandung), catatan kondisi jalan, serta tautan langsung ke Google Maps. |
+|  **3D Perspective Carousel** | Eksplorasi destinasi unggulan (Talaga Bodas, Gunung Papandayan, Pantai Santolo, Situ Bagendit, Candi Cangkuang) dengan transisi animasi halus dan latar belakang dinamis. |
+|  **Filter Skenario Perjalanan** | Penyaringan destinasi berdasarkan gaya perjalanan: **One-Day Trip**, **Camping & Pendakian**, dan **Lintas Selatan**. |
+|  **Galeri Multi-Foto Interaktif** | Tampilan pratinjau berbagai sudut lokasi lengkap dengan *thumbnail strip*, keterangan foto, dan navigasi *keyboard* (`←` / `→`). |
+|  **Cuaca Mikro & Travel Checklist** | Informasi suhu rata-rata tiap medan beserta daftar perlengkapan bawaan interaktif yang tersimpan otomatis di peramban. |
+|  **Itinerary Builder & Kalkulator Biaya** | Perhitungan otomatis estimasi tiket masuk, estimasi BBM & parkir berdasarkan titik keberangkatan (Garut Kota / Bandung), alokasi oleh-oleh, hingga pembagian patungan per orang. |
+|  **Salin & Bagikan ke WhatsApp** | Ekspor ringkasan jadwal perjalanan, tautan Google Maps, dan rincian anggaran dalam format pesan siap kirim ke grup WhatsApp. |
+|  **Pencarian Cepat (`Ctrl + K`)** | Pencarian instan untuk menemukan nama destinasi, kecamatan, hingga rekomendasi kuliner dan oleh-oleh khas Garut. |
+|  **Panduan Rute & Kondisi Medan** | Informasi rute lengkap dari Alun-Alun Garut Kota maupun Tol Cileunyi (Bandung), catatan kondisi jalan, serta tautan langsung ke Google Maps. |
 
 ---
 
@@ -50,7 +50,7 @@ Aplikasi ini menggabungkan antarmuka visual bergaya editorial (*3D Perspective C
 
 ---
 
-## 📂 Struktur Proyek
+##  Struktur Proyek
 
 ```text
 ├── public/
